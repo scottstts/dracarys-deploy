@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 806 118">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="scale(1 118)">
+      <stop stop-color="#f8cc8d"/>
+      <stop offset=".34" stop-color="#fff5da"/>
+      <stop offset=".6" stop-color="#ffe4b1"/>
+      <stop offset="1" stop-color="#da9c54"/>
+    </linearGradient>
+    <path id="r" fill-rule="evenodd" d="M0 16h33c22 0 33 8 33 22 0 12-9 20-21 23 12 16 24 36 45 45-22-1-32-9-53-40l-3-4H23v23q0 12 13 13v1H0v-1q12-1 12-13V30Q12 18 0 17Zm23 4v38q4 1 11 1c13 0 20-8 20-20 0-13-7-20-22-20Z"/>
+    <path id="a" fill-rule="evenodd" d="M0 99v-1q8-1 13-12L47 10l33 76q5 11 14 12v1H59v-1q13-1 8-12l-8-19H26l-8 19q-5 11 8 12v1Zm28-36h29L43 29Z"/>
+  </defs>
+  <g fill="url(#gold)">
+    <path fill-rule="evenodd" d="M1 3h43c43 0 64 21 64 52 0 32-23 53-61 53-14 0-33-2-46 6v-1c12-7 15-12 15-23V21Q16 6 1 4Zm28 5v89q5 6 19 6c30 0 45-17 45-46C93 25 76 7 43 7Z"/>
+    <use href="#r" x="125"/>
+    <use href="#a" x="220"/>
+    <path d="M409 41h-1c-4-16-17-23-32-23-23 0-35 16-35 40s13 40 36 40c16 0 27-9 34-25h1l-5 22q-14 7-32 7c-28 0-47-17-47-44s19-44 47-44c13 0 21 4 27 4q4 0 6-7h1Z"/>
+    <use href="#a" x="424"/>
+    <use href="#r" x="532"/>
+    <path d="M618 16h38v1q-13 1-7 12l21 32 19-32q6-11-6-12v-1h30v1q-10 1-18 12l-23 36v20q0 12 14 13v1h-39v-1q14-1 14-13V67l-25-38q-8-11-18-12Z"/>
+    <path d="M794 0v30h-1c-4-15-14-23-28-23-12 0-21 7-21 17 0 11 10 16 27 25 19 10 30 18 30 34 0 17-15 28-36 28-13 0-23-5-29-5q-5 0-7 10h-1V80h1c5 17 18 26 36 26 14 0 24-8 24-20 0-10-8-16-28-27-19-10-29-18-29-31 0-16 13-26 33-26 11 0 17 4 22 4q4 0 6-6Z"/>
+  </g>
+</svg>

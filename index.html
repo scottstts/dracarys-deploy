@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preload" href="/heros/rest.jpg" as="image" fetchpriority="high" />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dracarys — Burn It All</title>
+    <meta name="description" content="Take flight as a dragon over an empty island city. Breathe fire across the harbour and watch towers crumble in this desktop browser game." />
+    <link rel="canonical" href="https://dracarys.scottsun.io" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dracarys" />
+    <meta property="og:title" content="Dracarys — Burn It All" />
+    <meta property="og:description" content="Spread your wings above an empty island city. Breathe fire across the rooftops and watch the skyline fall." />
+    <meta property="og:url" content="https://dracarys.scottsun.io" />
+    <meta property="og:image" content="https://dracarys.scottsun.io/og_image.jpeg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A red dragon dives over the city, breathing fire into the square." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dracarys — Burn It All" />
+    <meta name="twitter:description" content="Take flight as a dragon and bring an empty island city down, one tower at a time." />
+    <meta name="twitter:image" content="https://dracarys.scottsun.io/og_image.jpeg" />
+    <meta name="twitter:image:alt" content="A red dragon dives over the city, breathing fire into the square." />
+    <meta name="theme-color" content="#111313" />
+    <script type="module" crossorigin src="/assets/index-BcKBa1P5.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-bTK-x5uD.css">
+  </head>
+  <body>
+    <main id="app" data-mode="intro">
+      <canvas id="world" aria-label="Dracarys, dragon flight and demolition sandbox"></canvas>
+      <section id="veil">
+        <div id="heroes" aria-hidden="true">
+          <img src="/heros/rest.jpg" alt="" fetchpriority="high" decoding="sync" />
+        </div>
+        <div class="menu">
+          <h1 id="title"><img src="/dracarys.svg" alt="Dracarys" /></h1>
+          <button type="button" id="enter" disabled>
+            <span id="prompt">Preparing flight</span>
+          </button>
+          <div id="loading" role="progressbar" aria-label="Loading Dracarys" aria-valuenow="0">
+            <div class="track"><div id="progress"></div></div>
+            <span id="percent">0%</span>
+          </div>
+          <p role="status" id="status">Please visit on desktop, <span>Chromium browsers recommended.</span></p>
+        </div>
+        <div class="guide">
+          <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>Move</div>
+          <div><kbd>Space</kbd>Launch / climb</div>
+          <div><kbd>Shift</kbd>Boost</div>
+          <div><kbd>G</kbd>Land / descend</div>
+          <div><kbd>Hold RMB</kbd>Free look</div>
+        </div>
+      </section>
+      <section id="hud" aria-hidden="true">
+        <svg id="reticle" width="44" height="44" viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="13" stroke="white" opacity=".34"/>
+          <circle cx="22" cy="22" r="13" stroke="#ffb965" id="meter" pathLength="100" stroke-width="2" transform="rotate(-90 22 22)"/>
+          <path d="M22 18l3 4-3 4-3-4z" fill="white"/>
+        </svg>
+        <div id="hint"></div>
+        <div id="motion"></div><div id="score"></div>
+      </section>
+    </main>
+  </body>
+</html>
